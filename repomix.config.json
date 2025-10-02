@@ -1,0 +1,29 @@
+{
+  "output": {
+    "filePath": "项目说明.md",
+    "style": "markdown"
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.js",
+    "**/*.jsx",
+    "**/*.json",
+    "**/*.sql",
+    "**/*.md",
+    "**/*.css"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/.git/**",
+      "**/coverage/**",
+      "**/*.log",
+      ".mcp.json"
+    ]
+  }
+}

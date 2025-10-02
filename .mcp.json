@@ -1,0 +1,58 @@
+{
+    "mcpServers": {
+        "supabase": {
+            "command": "cmd",
+            "args": [
+                "/c",
+                "npx",
+                "-y",
+                "@supabase/mcp-server-supabase",
+                "--project-ref=gqdtabkntozriqnrwlme"
+            ],
+            "env": {
+                "SUPABASE_ACCESS_TOKEN": "sbp_b3ed493b5e5b657cea39a6ddb941a7142f8c16a1"
+            }
+        },
+        "exa": {
+            "type": "http",
+            "url": "https://mcp.exa.ai/mcp",
+            "headers": {}
+        },
+        "memory": {
+            "command": "cmd",
+            "args": [
+                "/c",
+                "npx",
+                "-y",
+                "@smithery/cli@latest",
+                "run",
+                "@jasonmorganson/memory",
+                "--key",
+                "3f0f62a4-d0ec-4e82-9830-2594ae0bf7f0",
+                "--profile",
+                "critical-minnow-im0Knp"
+            ]
+        },
+        "repomix": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "repomix",
+                "--mcp"
+            ]
+        },
+        "reference-servers": {
+            "command": "cmd",
+            "args": [
+                "/c",
+                "npx",
+                "-y",
+                "@smithery/cli@latest",
+                "run",
+                "@kiennd/reference-servers",
+                "--key",
+                "3f0f62a4-d0ec-4e82-9830-2594ae0bf7f0"
+            ]
+        }
+    }
+}

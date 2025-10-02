@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -X POST \"https://api.supabase.com/v1/projects/gqdtabkntozriqnrwlme/database/query\" -H \"Authorization: Bearer sbp_b3ed493b5e5b657cea39a6ddb941a7142f8c16a1\" -H \"Content-Type: application/json\" -d '{\"\"query\"\":\"\"SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_name = ''''credentials'''' ORDER BY ordinal_position;\"\"}')",
+      "Bash(timeout 15 npm run dev)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 12 npm run dev)",
+      "Bash(curl:*)",
+      "Bash(npx vite:*)",
+      "Bash(cmd /c \"npm run dev\")",
+      "Bash(start cmd /k \"npm run dev\")",
+      "Bash(npx:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 30 npm run dev)",
+      "Bash(npm install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
